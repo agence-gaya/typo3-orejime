@@ -3,6 +3,7 @@
 	"description": "Orejime cookie manager for TYPO3",
 	"type": "typo3-cms-extension",
 	"license": "GPL-2.0-or-later",
+	"version": "14.0.0",
 	"keywords": [
 		"typo3",
 		"cookiebot",
