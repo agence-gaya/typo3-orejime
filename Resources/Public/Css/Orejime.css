@@ -1,0 +1,46 @@
+#orejime {
+    z-index: 9999;
+    font-size: 1rem;
+}
+
+.orejime-Notice {
+    border-radius: 0;
+    font-size: 1rem;
+}
+
+.orejime-Notice-actionItem .orejime-Button {
+    margin-bottom: 6px;
+}
+
+.orejime-AppList-item {
+    padding-left: 80px;
+}
+
+.orejime-AppItem-purposes {
+    margin-top: 0.25rem;
+}
+
+.orejime-Button {
+    background: revert;
+    color: revert;
+}
+
+.orejime-Button--save,
+.orejime-Button--accept {
+    background: revert;
+    color: revert;
+}
+
+.orejime-Button--decline {
+    background: revert;
+    color: revert;
+}
+
+.orejime-Button--info {
+    background: revert;
+    color: revert;
+}
+
+.orejime-Modal-closeButton {
+    cursor: pointer;
+}

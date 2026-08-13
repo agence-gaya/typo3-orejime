@@ -1,0 +1,32 @@
+page {
+    # Configure Orejime
+    jsInline {
+        1718302989 = USER
+        1718302989 {
+            userFunc = GAYA\Orejime\UserFunc\OrejimeUserFunc->generateConfiguration
+            privacyPolicy = {$plugin.tx_orejime.privacyPolicy}
+            fallbackLanguage = {$plugin.tx_orejime.fallbackLanguage}
+            withGoogleConsentMode = {$plugin.tx_orejime.withGoogleConsentMode}
+            withGoogleAnalytics = {$plugin.tx_orejime.withGoogleAnalytics}
+        }
+    }
+
+    # Include Orejime scripts and CSS
+    includeCSSLibs {
+        orejime = https://unpkg.com/orejime@2.2.1/dist/orejime.css
+    }
+    includeCSS {
+        orejimeOverride = EXT:orejime/Resources/Public/Css/Orejime.css
+    }
+    includeJSFooterlibs {
+        orejime = https://unpkg.com/orejime@2.2.1/dist/orejime.js
+    }
+
+    # Start Orejime
+    includeJSFooter {
+        orejime = EXT:orejime/Resources/Public/JavaScripts/Orejime.js
+
+        gtmConsentMode = EXT:orejime/Resources/Public/JavaScripts/GtmConsentMode.js
+        gtmConsentMode.if.isTrue = {$plugin.tx_orejime.withGoogleConsentMode}
+    }
+}

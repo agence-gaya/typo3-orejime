@@ -1,0 +1,10 @@
+plugin.tx_orejime {
+    # cat=plugin.tx_orejime/settings; type=string; label=ID or URL of the page describing your cookie policy
+    privacyPolicy = 10
+    # cat=plugin.tx_orejime/settings; type=string; label=Language to fallback
+    fallbackLanguage = en
+    # cat=plugin.tx_orejime/settings; type=boolean; label=If the site uses Google Consent Mode
+    withGoogleConsentMode = 1
+    # cat=plugin.tx_orejime/apps; type=boolean; label=If the site integrates Google Analytics
+    withGoogleAnalytics = 1
+}

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+	<file source-language="en" datatype="plaintext" original="messages" date="2020-01-08T14:54:00Z" product-name="orejime">
+		<header/>
+		<body>
+			<trans-unit id="consentModal.title">
+				<source>Information that we collect</source>
+			</trans-unit>
+			<trans-unit id="consentModal.description">
+				<source>Here you can see and customize the information that we collect.</source>
+			</trans-unit>
+			<trans-unit id="consentModal.privacyPolicy.name">
+				<source>privacy policy</source>
+			</trans-unit>
+			<trans-unit id="consentModal.privacyPolicy.text">
+				<source>To learn more, please read our {privacyPolicy}.</source>
+			</trans-unit>
+			<trans-unit id="consentNotice.title">
+				<source>Information that we collect</source>
+			</trans-unit>
+			<trans-unit id="consentNotice.changeDescription">
+				<source>There were changes since your last visit, please update your consent.</source>
+			</trans-unit>
+			<trans-unit id="consentNotice.description">
+				<source>We collect and process your information for the following purposes: {purposes}.</source>
+			</trans-unit>
+			<trans-unit id="consentNotice.learnMore">
+				<source>Learn more</source>
+			</trans-unit>
+			<trans-unit id="accept">
+				<source>Accept</source>
+			</trans-unit>
+			<trans-unit id="acceptAll">
+				<source>Accept all purposes</source>
+			</trans-unit>
+			<trans-unit id="save">
+				<source>Save</source>
+			</trans-unit>
+			<trans-unit id="saveData">
+				<source>Save my configuration on collected information</source>
+			</trans-unit>
+			<trans-unit id="decline">
+				<source>Decline</source>
+			</trans-unit>
+			<trans-unit id="declineAll">
+				<source>Decline all purposes</source>
+			</trans-unit>
+			<trans-unit id="close">
+				<source>Close</source>
+			</trans-unit>
+			<trans-unit id="enabled">
+				<source>Enabled</source>
+			</trans-unit>
+			<trans-unit id="disabled">
+				<source>Disabled</source>
+			</trans-unit>
+			<trans-unit id="app.purposes">
+				<source>Purposes</source>
+			</trans-unit>
+			<trans-unit id="app.purpose">
+				<source>Purpose</source>
+			</trans-unit>
+			<trans-unit id="poweredBy">
+				<source>Powered by Orejime</source>
+			</trans-unit>
+			<trans-unit id="newWindow">
+				<source>new window</source>
+			</trans-unit>
+
+			<trans-unit id="purposes.site">
+				<source>website functionalities</source>
+			</trans-unit>
+			<trans-unit id="purposes.analytics">
+				<source>understanding traffic levels, audience usage</source>
+			</trans-unit>
+
+			<trans-unit id="app.site.title">
+				<source>Website functionalities</source>
+			</trans-unit>
+			<trans-unit id="app.site.description">
+				<source>Without these cookies, we cannot provide you certain services on our website, like authentication to your personal account.</source>
+			</trans-unit>
+
+			<trans-unit id="app.googleanalytics.title">
+				<source>Google Analytics</source>
+			</trans-unit>
+			<trans-unit id="app.googleanalytics.description">
+				<source>Google Analytics is used to understand traffic levels and audience usage.</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

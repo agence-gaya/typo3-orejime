@@ -1,0 +1,29 @@
+{
+	"name": "gaya/typo3-orejime",
+	"description": "Orejime cookie manager for TYPO3",
+	"type": "typo3-cms-extension",
+	"license": "GPL-2.0-or-later",
+	"keywords": [
+		"typo3",
+		"cookiebot",
+		"gdpr"
+	],
+	"require": {
+		"typo3/cms-core": "^14.3"
+	},
+	"autoload": {
+		"psr-4": {
+			"GAYA\\Orejime\\": "Classes/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"GAYA\\Orejime\\Tests\\": "Tests/"
+		}
+	},
+	"extra": {
+		"typo3/cms": {
+			"extension-key": "orejime"
+		}
+	}
+}
